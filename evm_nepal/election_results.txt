@@ -1,0 +1,4 @@
+Time: 2026-06-17 16:33:49 | Voter ID (NIN): 1234567890 | Choice: Balendra Shah (Balen)
+Time: 2026-06-17 16:47:44 | Voter ID (NIN): 9999666777 | Choice: Balendra Shah (Balen)
+Time: 2026-06-17 16:59:43 | Voter ID (NIN): 9876543210 | Choice: Balendra Shah (Balen)
+Time: 2026-06-17 17:00:02 | Voter ID (NIN): 0987654320 | Choice: Gagan Thapa
